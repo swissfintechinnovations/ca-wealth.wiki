@@ -1,4 +1,4 @@
-![OpenWealth Association](https://openwealth.ch/wp-content/uploads/2023/04/OW_logo3.png)
+![OpenWealth Association](https://common-api.ch/images/Logos/OWA.png)
 ![ca-wealth](https://user-images.githubusercontent.com/116151702/236239144-3c899e32-a88c-4890-816e-ec45bcadc6e1.png)
 
 ***
