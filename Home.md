@@ -11,4 +11,4 @@ Here, all basic dos and dont's regarding API design and implementation are docum
 
 Please note that the Wealth APIs are not developed by SFTI, but by the [OpenWealth Association](https://openwealth.ch/) (OWA).
 
-SFTI's role is that of a reviewer, primarily ensuring that each Swiss API standardization recommendation follows the same design principles. This is being done in close cooperation with OWA. For clarification of content-related issues (change requests, etc.) please contact OWA directly via openwealth(@)synpulse.com.
+SFTI's role is that of a reviewer, primarily ensuring that each Swiss API standardization recommendation follows the same design principles. This is being done in close cooperation with OWA. For clarification of content-related issues (change requests, etc.) please contact OWA directly via [openwealth@synpulse.com](mailto:openwealth@synpulse.com).
