@@ -1,0 +1,1 @@
+The API standardization recommendation for the Wealth APIs are developed at the Open Wealth Assoc., which is independent from SFTI. SFTI is only responsible for hosting and distributing the major versions of these API specs.
