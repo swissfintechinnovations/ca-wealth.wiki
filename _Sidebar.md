@@ -3,7 +3,7 @@
 
 API specific Information
 
-[Introduction](https://github.com/swissfintechinnovations/ca-wealth/wiki/Introduction)
+- [Introduction](https://github.com/swissfintechinnovations/ca-wealth/wiki/Introduction)
 
 **Implementation Guidelines**
 - [Style Guide Common API](https://github.com/swissfintechinnovations/.github/wiki/Style-Guide-Common-APIs)
