@@ -1,1 +1,5 @@
-The API standardization recommendation for the Wealth APIs are developed at the Open Wealth Assoc., which is independent from SFTI. SFTI is only responsible for hosting and distributing the major versions of these API specs.
+The API standardization recommendation for the Wealth APIs are developed at the [OpenWealth Association](https://openwealth.ch/) (OWA), which is independent from SFTI. SFTI is only responsible for hosting and distributing the major versions of these API specs.
+
+SFTI's role is that of a reviewer, primarily ensuring that each Swiss API standardization recommendation follows the same design principles. This is being done in close cooperation with OWA. For clarification of content-related issues (change requests, etc.) please contact OWA directly via [openwealth@synpulse.com](mailto:openwealth@synpulse.com).
+
+Here, all basic dos and dont's regarding API design and implementation are documented (Section _Implementation Guidelines_). Furthermore, the current version of each API may be examined through a comfortable API viewer (section _Documentation_).
