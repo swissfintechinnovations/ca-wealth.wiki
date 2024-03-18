@@ -1,4 +1,5 @@
-![OpenWealth Association](https://common-api.ch/images/Logos/OWA.png)
+![OpenWealth Association](https://github.com/swissfintechinnovations/ca-wealth/assets/116151702/6b14090d-b88f-4b2b-aaf6-b0576b04138a)
+---
 ![ca-wealth](https://user-images.githubusercontent.com/116151702/236239144-3c899e32-a88c-4890-816e-ec45bcadc6e1.png)
 
 ***
